@@ -28,3 +28,7 @@ We prioritize **quality, novelty, and stability** over quantity. A good persona 
 ## Code of Conduct
 
 By contributing, you agree to maintain a respectful and collaborative environment. We reserve the right to reject or modify any submission that does not meet the quality and safety standards of this vault.
+
+## Atomic Commit Discipline
+
+Create atomic, fine-grained commits. Every commit MUST contain the smallest logically independent, coherent, and defensible unit of change. Determine commit boundaries by logical changes, NOT file count, line count, directory, or development session. Multiple independent changes in one file MUST be separate commits; one logical change spanning multiple files MAY share a commit. Implement, validate, and commit each independent change before proceeding to the next. Use selective staging, including individual hunks when necessary. Never bundle unrelated changes or accumulate massive diffs into convenience commits. Preserve valid intermediate states wherever practical. Optimize for rollback precision, regression isolation, traceability, and effective `git bisect`, NOT minimizing commit count. When changes cannot reasonably be separated, explain why. When in doubt, separate independent changes.
